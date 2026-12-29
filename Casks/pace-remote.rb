@@ -1,8 +1,8 @@
 # Written by packaging/channels/homebrew.sh in Pace Remote's repository, on
 # each stable release: change that script, not this file.
 cask "pace-remote" do
-  version "0.1.9"
-  sha256 "10709b485c8a3bd5e6a74d505bc74129f6d2c371710e492a31d9d24cf62fe121"
+  version "0.2.0"
+  sha256 "31581aeadbe6ac631d05573bb35955b96cd6f4d1239ae5d7f9f68a7d8298c237"
 
   url "https://github.com/grpace/pace-remote/releases/download/v#{version}/pace-remote-#{version}-macos-arm64.dmg"
   name "Pace Remote"
